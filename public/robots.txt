@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://dentists.deals/sitemap.xml
+Sitemap: https://dentist.deals/sitemap.xml
