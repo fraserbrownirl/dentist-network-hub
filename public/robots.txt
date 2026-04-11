@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://dentistsdeals.lovable.app/sitemap.xml
+Sitemap: https://dentists.deals/sitemap.xml
